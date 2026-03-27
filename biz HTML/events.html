@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - St. Olaf Lutheran Church</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom right, #800080, #DAA520); /* Purple and Gold ambiance */
+            color: #333;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.8);
+        }
+        .church-name {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #DAA520;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            background: linear-gradient(to right, #DAA520, #FFD700);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nav-links {
+            text-align: right;
+        }
+        .nav-links a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #800080;
+            font-weight: bold;
+            font-size: 1.1em;
+            padding: 5px 10px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+        .nav-links a:hover {
+            background-color: rgba(128, 0, 128, 0.2);
+        }
+        .page-title {
+            text-align: center;
+            margin: 50px 0;
+            font-size: 3.5em;
+            font-weight: bold;
+            color: #FFC0CB; /* Rose color */
+            text-shadow: 4px 4px 6px rgba(0, 0, 0, 0.3); /* 3D effect */
+            letter-spacing: 1px;
+        }
+        .event-photos {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 50px auto;
+            width: 80%;
+        }
+        .event-photo-item {
+            border: 5px solid #DAA520; /* Gold border */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+            overflow: hidden;
+            flex: 1;
+            max-width: 350px;
+        }
+        .event-photo-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="church-name">St. Olaf Lutheran Church</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="teachings.html">Teachings</a>
+            <a href="events.html">Events</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="page-title">Fun Events with the Church</div>
+
+    <div class="event-photos">
+        <div class="event-photo-item">
+            <img src=biz7.png text=Event+Photo+1" alt="Event Photo 1">
+        </div>
+        <div class="event-photo-item">
+            <img src=biz8.png text=Event+Photo+2" alt="Event Photo 2">
+        </div>
+        <div class="event-photo-item">
+            <img src=biz9.png text=Event+Photo+3" alt="Event Photo 3">
+        </div>
+    </div>
+</body>
+</html>
